@@ -1,6 +1,6 @@
 # Ubuntu
 
-### Take a screenshot of an area and have it saved to your clipboard
+### Take a screenshot of an area and have the url saved to your clipboard
 
 - Create an executable script file with the following content:
 ```
